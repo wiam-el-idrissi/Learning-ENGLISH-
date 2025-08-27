@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>English Learning Hub</h1>
+            <p>Maîtrisez l'anglais facilement avec nos ressources organisées</p>
+        </div>
+        <div class="wave"></div>
+    </header>
+
+    <nav class="category-nav">
+        <ul>
+            <li><a href="#" class="active" data-category="basics">Bases</a></li>
+            <li><a href="#" data-category="food">Nourriture</a></li>
+            <li><a href="#" data-category="travel">Voyage</a></li>
+            <li><a href="#" data-category="business">Business</a></li>
+            <li><a href="#" data-category="technology">Technologie</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="vocabulary-section">
+            <h2 class="section-title"><i class="fas fa-book-open"></i> Vocabulaire</h2>
+            <div class="category-info">
+                <h3 id="current-category">Bases de l'anglais</h3>
+                <p id="category-description">Vocabulaire essentiel pour commencer</p>
+            </div>
+            
+            <div class="word-grid" id="word-container">
+                <!-- Les cartes seront générées par JavaScript -->
+            </div>
+        </section>
+
+        <section class="flashcard-section hidden">
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-front">
+                        <div class="flashcard-image-container">
+                            <img id="flashcard-image" src="" alt="Word image">
+                        </div>
+                        <h3 id="flashcard-word">Word</h3>
+                        <p class="flashcard-category">Category</p>
+                        <button class="audio-btn" id="front-audio-btn">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                    </div>
+                    <div class="flashcard-back">
+                        <p id="flashcard-translation">Translation</p>
+                        <p id="flashcard-example">Example sentence</p>
+                        <button class="audio-btn" id="back-audio-btn">
+                            <i class="fas fa-volume-up"></i> Prononciation
+                        </button>
+                    </div>
+                </div>
+                <div class="flashcard-controls">
+                    <button id="prev-card"><i class="fas fa-arrow-left"></i> Précédent</button>
+                    <button id="next-card">Suivant <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+            <button id="close-flashcard" class="close-btn"><i class="fas fa-times"></i> Fermer</button>
+        </section>
+
+        <!-- Lecteur audio caché -->
+        <audio id="audio-player"></audio>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>English Learning Hub</h3>
+                <p>Votre compagnon pour maîtriser l'anglais</p>
+            </div>
+            <div class="footer-section">
+                <h3>Ressources</h3>
+                <ul>
+                    <li><a href="#">Grammaire</a></li>
+                    <li><a href="#">Exercices</a></li>
+                    <li><a href="#">Quiz</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 English Learning Hub. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
